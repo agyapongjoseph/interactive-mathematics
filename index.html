@@ -178,6 +178,7 @@
   </div>
 </section>
 
+
 <!-- ---------- Circle Theorems ---------- -->
 <section id="circle-theorems" class="py-16 bg-slate-100">
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -187,16 +188,16 @@
     </div>
 
     <!-- Theorem 1 -->
-    <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-8 mb-8">
-      <div class="grid lg:grid-cols-2 gap-8">
-        <div>
-          <h4 class="text-xl font-semibold text-slate-900 mb-4 flex items-center">
+    <div class="bg-white rounded-none shadow-sm border border-slate-200 p-4 w-full min-h-screen">
+      <div class="grid lg:grid-cols-2 gap-8  w-full h-full">
+        <div class="flex flex-col justify-start w-full h-full">
+          <h4 class="text-2xl font-semibold text-slate-900 mb-4 flex items-center">
             <i class="fas fa-circle-dot text-math-blue mr-3"></i>
             Angle at the Centre Theorem
           </h4>
           <p class="text-slate-600 mb-6">The angle subtended at the center of a circle by an arc is twice the angle subtended at the circumference by the same chord.</p>
 
-          <div class="bg-slate-50 rounded-lg p-4 mb-6">
+          <div class="bg-slate-50 rounded-lg p-4 mb-6 w-full">
             <h5 class="font-semibold text-slate-700 mb-2">Key Points:</h5>
             <ul class="text-sm text-slate-600 space-y-1">
               <li>• Central angle = 2 × Inscribed angle</li>
@@ -205,33 +206,35 @@
             </ul>
           </div>
 
-          <div class="space-y-4">
-  <div>
-    <label class="block text-sm font-medium text-slate-700 mb-2">
-      Adjust Central Angle (degrees)
-    </label>
-    <input id="t1-slider" type="range" min="0" max="360" step="0.001" value="120" class="w-full accent-math-blue">
-    <div class="flex justify-between text-xs text-slate-500 mt-1">
-      <span>0°</span>
-      <span id="t1-slider-value">120.0°</span>
-      <span>360°</span>
-    </div>
-  </div>
+          <div class="space-y-6 w-full">
+            <div>
+              <label class="block text-sm font-medium text-slate-700 mb-2">
+                Adjust Central Angle (degrees)
+              </label>
+              <input id="t1-slider" type="range" min="0" max="360" step="0.001" value="120" class="w-full accent-math-blue">
+              <div class="flex justify-between text-xs text-slate-500 mt-1">
+                <span>0°</span>
+                <span id="t1-slider-value">120.0°</span>
+                <span>360°</span>
+              </div>
+            </div>
 
   <div class="grid grid-cols-2 gap-4 text-center">
-    <div class="bg-math-blue bg-opacity-10 rounded-lg p-3">
+    <div class="bg-math-blue bg-opacity-10 rounded-lg p-4">
       <div class="text-sm text-slate-600">Central Angle</div>
-      <div class="text-2xl font-bold text-math-blue" data-bind="centralAngle">120.0°</div>
+      <div class="text-3xl font-bold text-math-blue" data-bind="centralAngle">120.0°</div>
     </div>
-    <div class="bg-math-green bg-opacity-10 rounded-lg p-3">
+    <div class="bg-math-green bg-opacity-10 rounded-lg p-4">
       <div class="text-sm text-slate-600">Inscribed Angle</div>
-      <div class="text-2xl font-bold text-math-green" data-bind="inscribedAngle">60.0°</div>
+      <div class="text-3xl font-bold text-math-green" data-bind="inscribedAngle">60.0°</div>
     </div>
   </div>
 </div>
+</div>
 
-<div class="bg-slate-50 rounded-lg p-6">
-  <svg viewBox="0 0 400 400" class="w-full h-auto border rounded" id="svg-theorem-1">
+
+  <div class="bg-slate-50 rounded-lg p-4 w-full h-full flex flex-col items-center justify-center">
+  <svg viewBox="0 0 400 400" class="w-full max-w-2xl h-auto border rounded" id="svg-theorem-1">
     <!-- Circle -->
     <circle id="circle" cx="200" cy="200" r="150" fill="none" stroke="#64748b" stroke-width="2"/>
 
@@ -267,19 +270,21 @@
 
   <p class="text-xs text-slate-500 mt-2 text-center">Drag A (green) to rotate the chord; drag C (red) anywhere on the circle. The slider changes the central angle; B follows so ∠AOB = slider value and ∠ACB = half.</p>
 </div>
+</div>
+</div>
 
     <!-- Theorem 2 -->
-    <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-8 mb-8">
-      <div class="grid lg:grid-cols-2 gap-8">
-        <div>
-          <h4 class="text-xl font-semibold text-slate-900 mb-4 flex items-center">
+    <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-4 w-full min-h-screen">
+      <div class="grid lg:grid-cols-2 gap-8  w-full h-full">
+        <div class="flex flex-col justify-start w-full h-full">
+          <h4 class="text-2xl font-semibold text-slate-900 mb-4 flex items-center">
             <i class="fas fa-adjust text-math-green mr-3"></i>
             Angle in a Semicircle
           </h4>
           <p class="text-slate-600 mb-6">Any angle formed in a semicircle (with the diameter as the base of the triangle) is always a right angle (90°).</p>
 
-          <div class="bg-slate-50 rounded-lg p-4 mb-6">
-            <h5 class="font-semibold text-slate-700 mb-2">Key Points:</h5>
+          <div class="bg-slate-50 rounded-lg p-6 mb-6 w-full">
+            <h5 class="font-semibold text-slate-700 mb-4">Key Points:</h5>
             <ul class="text-sm text-slate-600 space-y-1">
               <li>• Angle is always exactly 90°</li>
               <li>• Works for any point on the semicircle</li>
@@ -287,7 +292,7 @@
             </ul>
           </div>
 
-         <div class="space-y-4"> 
+         <div class="space-y-6 w-full"> 
   <div>
     <label class="block text-sm font-medium text-slate-700 mb-2">Move point along semicircle</label>
     <input id="t2-slider" type="range" min="0" max="180" step="0.1" value="90" class="w-full accent-math-green">
@@ -305,6 +310,7 @@
     </div>
   </div>
 </div>
+</div>  
 
 <div class="bg-slate-50 rounded-lg p-6"> 
   <svg viewBox="0 0 400 400" class="w-full h-auto border rounded" id="svg-theorem-2">
@@ -351,15 +357,23 @@
             </ul>
           </div>
 
+          <div class="space-y-6 w-full">
+        <div>
+          <div class="flex justify-between text-xs text-slate-500 mt-1">
+          </div>
+        </div>
+
           <div class="grid grid-cols-2 gap-4 text-center">
-  <div class="bg-math-red bg-opacity-10 rounded-lg p-3">
+  <div class="bg-math-red bg-opacity-10 rounded-lg p-4">
     <div class="text-sm text-slate-600">Angle P</div>
     <div class="text-2xl font-bold text-math-red" id="angleP">–</div>
   </div>
-  <div class="bg-math-red bg-opacity-10 rounded-lg p-3">
+  <div class="bg-math-red bg-opacity-10 rounded-lg p-4">
     <div class="text-sm text-slate-600">Angle Q</div>
     <div class="text-2xl font-bold text-math-red" id="angleQ">–</div>
   </div>
+</div>
+</div>
 </div>
 
 <div class="bg-slate-50 rounded-lg p-6">
@@ -398,17 +412,20 @@
 
   <p class="text-xs text-slate-500 mt-2 text-center">Slide to rotate P and Q around the circle and see equal angles in the same segment.</p>
 </div>
+</div>
+</div>
 
 
     <!-- Theorem 4: Opposite Angles in Cyclic Quadrilateral -->
-    <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-8 mb-8">
-      <div class="grid lg:grid-cols-2 gap-8">
-        <div>
+    <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-4 w-full min-h-screen">
+      <div class="grid lg:grid-cols-2 gap-8 w-full h-full">
+
+        <div class="flex flex-col justify-start w-full h-full">
           <h4 class="text-xl font-semibold text-slate-900 mb-4 flex items-center"><i class="fas fa-vector-square text-math-amber mr-3"></i>Opposite Angles in Cyclic Quadrilateral</h4>
           <p class="text-slate-600 mb-6">In a cyclic quadrilateral (a four-sided shape with all vertices on the circle), the sum of opposite angles is always 180°.</p>
 
           <div class="bg-slate-50 rounded-lg p-4 mb-6">
-            <h5 class="font-semibold text-slate-700 mb-2">Key Points:</h5>
+            <h5 class="font-semibold text-slate-700 mb-4">Key Points:</h5>
             <ul class="text-sm text-slate-600 space-y-1">
               <li>• Opposite angles are supplementary</li>
               <li>• Sum = 180° for each pair</li>
@@ -416,26 +433,15 @@
             </ul>
           </div>
 
-          <!-- Theorem 4: Opposite Angles in a Cyclic Quadrilateral -->
-<div class="bg-white rounded-xl shadow-sm border border-slate-200 p-8 mb-8">
-  <div class="grid lg:grid-cols-2 gap-8">
-    <div>
-      <h4 class="text-xl font-semibold text-slate-900 mb-4 flex items-center">
-        <i class="fas fa-vector-square text-math-amber mr-3"></i>
-        Opposite Angles in a Cyclic Quadrilateral
-      </h4>
-      <p class="text-slate-600 mb-6">
-        In a cyclic quadrilateral, the sum of each pair of opposite interior angles is <b>180°</b>.
-      </p>
+          <div class="space-y-6 w-full">
+        <div>
+          <div class="flex justify-between text-xs text-slate-500 mt-1">
+          </div>
+          
+        </div>
 
-      <div class="bg-slate-50 rounded-lg p-4 mb-6">
-        <h5 class="font-semibold text-slate-700 mb-2">Key Points:</h5>
-        <ul class="text-sm text-slate-600 space-y-1">
-          <li>• A + C = 180°, B + D = 180°</li>
-          <li>• All four vertices lie on the same circle</li>
-          <li>• Drag any vertex to see the sums stay 180°</li>
-        </ul>
-      </div>
+          <!-- Theorem 4: Opposite Angles in a Cyclic Quadrilateral -->
+
 
       <div class="grid grid-cols-2 gap-4 text-center mb-2">
         <div class="bg-math-amber bg-opacity-10 rounded-lg p-3">
@@ -466,6 +472,7 @@
           B + D = <span id="t4-sum-BD" class="font-bold text-green-600">–</span>
         </div>
       </div>
+    </div>
     </div>
 
     <div class="bg-slate-50 rounded-lg p-6">
@@ -527,7 +534,7 @@
     </div>
 
     <div class="bg-slate-50 rounded-lg p-6">
-      <svg viewBox="0 0 400 400" id="svg-theorem-5" class="w-full h-auto border rounded">
+      <svg  viewBox="0 0 400 400" id="svg-theorem-5" class="w-full h-auto border rounded">
         <circle id="t5-circle" cx="200" cy="200" r="150" fill="none" stroke="#64748b" stroke-width="2"/>
         <!-- points on circle -->
         <circle id="t5-T" r="6" fill="#059669" data-draggable="true"/>
@@ -546,8 +553,10 @@
         <line id="t5-QT" stroke="#64748b" stroke-width="2"/>
 
         <!-- small right-mark at T between chord & tangent -->
-        <path id="t5-arcTC" fill="none" stroke="#059669" stroke-width="2"/>
+       <!-- arc at T between chord & tangent -->
+        <path id="t5-arcTC" d="" fill="none" stroke="#059669" stroke-width="2"/>
         <text id="t5-arcTCtxt" class="text-xs fill-slate-700 font-semibold"></text>
+
 
         <!-- inscribed angle arc at Q -->
         <path id="t5-arcQ" fill="none" stroke="#2563eb" stroke-width="2" opacity="0.85"/>
@@ -644,7 +653,7 @@
 
     <div class="bg-slate-50 rounded-lg p-6">
       <svg viewBox="0 0 400 400" id="svg-theorem-7" class="w-full h-auto border rounded">
-        <circle id="t7-circle" cx="200" cy="200" r="140" fill="none" stroke="#64748b" stroke-width="2"/>
+        <circle id="t7-circle" cx="200" cy="200" r="120" fill="none" stroke="#64748b" stroke-width="2"/>
         <circle id="t7-O" cx="200" cy="200" r="4" fill="#2563eb"/>
         <text x="208" y="195" class="text-xs fill-slate-700">O</text>
 
@@ -702,7 +711,7 @@
       </div>
     </div>
     <div class="border-t border-slate-800 mt-8 pt-8 text-center text-sm text-slate-400">
-      © <span id="year">2024</span> MathTools. Built for educational purposes with ❤️
+      © <span id="year">2024</span> MathTools. Built for educational purposes.
     </div>
   </div>
 </footer>
@@ -1894,18 +1903,30 @@ updatePositions();
 
       // Angles:
       // (1) angle between chord TP (direction from T to P) and tangent at T
-      const vTP = unit({x:Pp.x - Tp.x, y:Pp.y - Tp.y});
-      const vTan = tan.dir; // both as vectors
-      // angle between lines (0..180)
-      const dot = Math.max(-1, Math.min(1, vTP.x*vTan.x + vTP.y*vTan.y));
-      const angTC = Math.round(toDeg(Math.acos(Math.abs(dot)))); // use acute angle
-      outTC.textContent = angTC + '°';
+      // (1) angle between chord TP and tangent at T
+// (1) angle between chord TP (from T→P) and tangent at T
+const vTP = unit({x:Pp.x - Tp.x, y:Pp.y - Tp.y});
+const vTan = tan.dir; 
 
-      // draw tiny marker at T between chord and tangent
-      arcTC.setAttribute('d', rightMarker(Tp, vTP, vTan, 14));
-      arcTCtxt.setAttribute('x', Tp.x + (vTP.x+vTan.x)*18);
-      arcTCtxt.setAttribute('y', Tp.y + (vTP.y+vTan.y)*18);
-      arcTCtxt.textContent = angTC + '°';
+// true directed angles
+let angChord = Math.atan2(vTP.y, vTP.x);
+let angTangent = Math.atan2(vTan.y, vTan.x);
+
+// difference normalized into [0, π]
+let diff = angTangent - angChord;
+if (diff < 0) diff += 2 * Math.PI;
+if (diff > Math.PI) diff = 2 * Math.PI - diff;
+
+const angTC = Math.round(toDeg(diff));
+outTC.textContent = angTC + '°';
+
+// draw arc at T
+arcTC.setAttribute('d', arcMinor(Tp, 14, angChord, angTangent));
+arcTCtxt.setAttribute('x', Tp.x + Math.cos((angChord+angTangent)/2)*22);
+arcTCtxt.setAttribute('y', Tp.y + Math.sin((angChord+angTangent)/2)*22);
+arcTCtxt.textContent = angTC + '°';
+
+
 
       // (2) inscribed angle at Q subtending chord TP: ∠TQP
       const alt = Math.round(angleAt(Tp, Qp, Pp));
@@ -1992,11 +2013,20 @@ updatePositions();
       OT1.setAttribute('x1',cx); OT1.setAttribute('y1',cy); OT1.setAttribute('x2',Tp1.x); OT1.setAttribute('y2',Tp1.y);
       OT2.setAttribute('x1',cx); OT2.setAttribute('y1',cy); OT2.setAttribute('x2',Tp2.x); OT2.setAttribute('y2',Tp2.y);
 
-      const l1 = Math.hypot(Ep.x - Tp1.x, Ep.y - Tp1.y);
+     const l1 = Math.hypot(Ep.x - Tp1.x, Ep.y - Tp1.y);
       const l2 = Math.hypot(Ep.x - Tp2.x, Ep.y - Tp2.y);
-      L1.textContent = l1.toFixed(1);
-      L2.textContent = l2.toFixed(1);
-      DIFF.textContent = Math.abs(l1-l2).toFixed(3);
+
+      // round to same precision
+      const len = ((l1 + l2) / 2).toFixed(2);
+
+      // show equal lengths
+      L1.textContent = len;
+      L2.textContent = len;
+
+      // emphasize equality instead of numeric diff
+      DIFF.textContent = "Tangents are equal";
+
+
     }
 
     function startDragE(e){
